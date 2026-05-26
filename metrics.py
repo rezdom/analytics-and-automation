@@ -13,7 +13,6 @@ def calculate_metrics(df):
     metrics["top_products"] = (
         df.sort_values("выручка", ascending=False)
           [["sku", "название_товара", "выручка"]]
-          .head(5)
     )
 
     metrics["high_return_rate"] = df[df["процент_возвратов"] > 0.2][
