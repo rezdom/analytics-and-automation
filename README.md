@@ -1,7 +1,7 @@
 # Итоговый отчет по проекту автоматизации аналитики
 
 ## 1. Ссылка на итоговое решение
-https://docs.google.com/spreadsheets/d/1UKmIzGqCYJQU4BD2YcWHCOodrZFboSv47ETHFB4mHJQ/edit?gid=15
+https://docs.google.com/spreadsheets/d/1UKmIzGqCYJQU4BD2YcWHC0odrZFboSv47ETHFB4mHJQ/edit?gid=1573191601#gid=1573191601
 
 ## 2. Ссылка на workflow / automation
 https://github.com/rezdom/analytics-and-automation
